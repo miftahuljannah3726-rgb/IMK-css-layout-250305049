@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tugas CSS Layout IMK</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="atas">
+
+  <header class="navbar">
+    <div class="logo">Latihan CSS</div>
+    <nav class="menu">
+      <a href="#box-model">Box Model</a>
+      <a href="#positioning">Position</a>
+      <a href="#responsive">Responsive</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="box-model" class="bagian">
+      <h2>1. Box Model &amp; Overflow</h2>
+      <div class="contoh-box">
+        <p>Ini kotak buat tes margin, border, sama padding.</p>
+      </div>
+
+      <div class="overflow-wrap">
+        <div class="ov-item">
+          <p class="subjudul">hidden</p>
+          <div class="ov-box ov-hidden">
+            <p>Tes isi teks panjang biar kelihatan kepotong di bagian bawah. Satu dua tiga empat lima enam tujuh delapan sembilan sepuluh. Tambahin kalimat lagi biar lewat batas kotaknya.</p>
+          </div>
+        </div>
+
+        <div class="ov-item">
+          <p class="subjudul">scroll</p>
+          <div class="ov-box ov-scroll">
+            <p>Tes isi teks panjang biar kelihatan scrollbarnya. Satu dua tiga empat lima enam tujuh delapan sembilan sepuluh. Tambahin kalimat lagi biar bisa digeser ke bawah.</p>
+          </div>
+        </div>
+
+        <div class="ov-item">
+          <p class="subjudul">auto</p>
+          <div class="ov-box ov-auto">
+            <p>Tes isi teks panjang biar scrollbarnya muncul otomatis. Satu dua tiga empat lima enam tujuh delapan sembilan sepuluh. Tambahin kalimat lagi biar lewat batas kotaknya.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="positioning" class="bagian">
+      <h2>2. Positioning</h2>
+      <div class="kotak-relative">
+        <span class="label-absolute">Baru</span>
+        <p>Ini kotak relative, label merah di pojok pakai absolute.</p>
+        <div class="kotak-geser">Kotak geser</div>
+      </div>
+      <p class="catatan">Navbar di atas pakai sticky, tombol di pojok bawah pakai fixed.</p>
+    </section>
+
+    <section id="responsive" class="bagian">
+      <h2>3. Responsive</h2>
+      <div class="grid-kartu">
+        <div class="kartu">
+          <h3>Kotak 1</h3>
+          <p>Isi kotak pertama.</p>
+        </div>
+        <div class="kartu">
+          <h3>Kotak 2</h3>
+          <p>Isi kotak kedua.</p>
+        </div>
+        <div class="kartu">
+          <h3>Kotak 3</h3>
+          <p>Isi kotak ketiga.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a href="#atas" class="tombol-atas">Atas</a>
+
+  <footer class="footer">
+    <p>Tugas CSS Layouting</p>
+  </footer>
+
+</body>
+</html>
